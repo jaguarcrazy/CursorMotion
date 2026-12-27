@@ -4,13 +4,13 @@
 
 **Dê movimento ao seu mouse.**
 
-Um desfoque de movimento suave para o ponteiro do Windows, feito do seu próprio cursor.
+A sensação de um monitor 240 Hz no seu mouse, com o monitor que você já tem.
 
 [![Baixar para Windows](https://img.shields.io/badge/Baixar_para_Windows-5470EB?style=for-the-badge)](https://github.com/jaguarcrazy/CursorMotion/releases/latest/download/CursorMotion.zip)
 
 Windows 10 e 11 · 64 bits · Gratuito · Código aberto
 
-<img src="docs/apresentacao.gif" width="100%" alt="Apresentação: abrir o CursorMotion, ajustar a intensidade e a duração do rastro, esconder o cursor em movimentos rápidos e fechar a janela para a bandeja">
+<img src="docs/apresentacao.webp" width="100%" alt="Apresentação: abrir o CursorMotion, ajustar a intensidade e a duração do rastro, esconder o cursor em movimentos rápidos, fechar a janela para a bandeja e mover o mouse com sensação de 240 Hz">
 
 <sub><a href="https://github.com/jaguarcrazy/CursorMotion/raw/main/docs/apresentacao.mp4">Baixar o vídeo em Full HD, 60 quadros por segundo</a></sub>
 
@@ -18,18 +18,19 @@ Windows 10 e 11 · 64 bits · Gratuito · Código aberto
 
 ## Veja a diferença
 
-O mesmo movimento, ao mesmo tempo, sem e com o CursorMotion.
+Em uma tela comum, o cursor pula de um ponto a outro quando você mexe o mouse rápido. O CursorMotion preenche esses saltos com um desfoque curto, e o movimento parece contínuo, como em um monitor de 240 Hz.
 
 <div align="center">
 
-<img src="docs/comparacao.gif" width="100%" alt="Comparação lado a lado do mesmo movimento do cursor, sem e com o rastro do CursorMotion">
+<img src="docs/comparacao.webp" width="100%" alt="Comparação lado a lado do mesmo movimento do cursor, sem e com o rastro do CursorMotion">
 
-<sub>Simulação com intensidade de 90% e rastro de 100 ms · <a href="https://github.com/jaguarcrazy/CursorMotion/raw/main/docs/comparacao.mp4">Baixar o vídeo em Full HD, 60 quadros por segundo</a></sub>
+<sub>Simulação com intensidade de 50% e rastro de 29 ms · <a href="https://github.com/jaguarcrazy/CursorMotion/raw/main/docs/comparacao.mp4">Baixar o vídeo em Full HD, 60 quadros por segundo</a></sub>
 
 </div>
 
 ## Por que usar
 
+- **Sensação de 240 Hz:** movimentos rápidos ficam mais fluidos e fáceis de acompanhar.
 - **Usa o seu cursor:** o rastro acompanha o ponteiro que você já tem, inclusive os personalizados.
 - **Do seu jeito:** ajuste a intensidade, a duração e a velocidade em que o efeito aparece.
 - **Discreto:** fica na bandeja e pode pausar sozinho em tela cheia.
@@ -66,6 +67,18 @@ Para sair, clique com o botão direito no ícone e escolha **Sair**.
 Os ajustes ficam em `CursorMotion.ini`, ao lado do programa.
 
 ## Perguntas frequentes
+
+<details>
+<summary><b>Ele transforma meu monitor em 240 Hz?</b></summary>
+
+Não. A taxa de atualização do monitor continua a mesma. O desfoque preenche os saltos do cursor, e isso dá uma sensação de fluidez parecida.
+</details>
+
+<details>
+<summary><b>Quais ajustes aparecem nos vídeos?</b></summary>
+
+Intensidade 50%, duração 29 ms, velocidade mínima em zero e cursor escondido a partir de 20 cm/s. São os mesmos que já vêm no ZIP.
+</details>
 
 <details>
 <summary><b>Quais versões do Windows funcionam?</b></summary>
