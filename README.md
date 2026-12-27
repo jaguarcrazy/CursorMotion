@@ -12,7 +12,7 @@ Windows 10 e 11 · 64 bits · Gratuito · Código aberto
 
 <img src="docs/apresentacao.gif" width="100%" alt="Apresentação: abrir o CursorMotion, ajustar a intensidade e a duração do rastro, esconder o cursor em movimentos rápidos e fechar a janela para a bandeja">
 
-<sub><a href="docs/apresentacao.mp4">Ver em Full HD, 60 quadros por segundo</a></sub>
+<sub><a href="https://github.com/jaguarcrazy/CursorMotion/raw/main/docs/apresentacao.mp4">Baixar o vídeo em Full HD, 60 quadros por segundo</a></sub>
 
 </div>
 
@@ -24,7 +24,7 @@ O mesmo movimento, ao mesmo tempo, sem e com o CursorMotion.
 
 <img src="docs/comparacao.gif" width="100%" alt="Comparação lado a lado do mesmo movimento do cursor, sem e com o rastro do CursorMotion">
 
-<sub>Simulação com intensidade de 90% e rastro de 100 ms · <a href="docs/comparacao.mp4">Ver em Full HD, 60 quadros por segundo</a></sub>
+<sub>Simulação com intensidade de 90% e rastro de 100 ms · <a href="https://github.com/jaguarcrazy/CursorMotion/raw/main/docs/comparacao.mp4">Baixar o vídeo em Full HD, 60 quadros por segundo</a></sub>
 
 </div>
 
