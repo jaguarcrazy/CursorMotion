@@ -1,39 +1,93 @@
+<div align="center">
+
 # CursorMotion
 
 **Dê movimento ao seu mouse.**
 
-O CursorMotion adiciona um desfoque de movimento ao ponteiro do Windows. Cada gesto deixa um rastro suave, feito do seu próprio cursor, que se desfaz em milésimos de segundo. Quando o mouse para, o rastro some e a tela fica limpa.
+Um desfoque de movimento suave para o ponteiro do Windows, feito do seu próprio cursor.
+
+[![Baixar para Windows](https://img.shields.io/badge/Baixar_para_Windows-5470EB?style=for-the-badge)](https://github.com/jaguarcrazy/CursorMotion/releases/latest/download/CursorMotion.zip)
+
+Windows 10 e 11 · 64 bits · Gratuito · Código aberto
+
+<img src="docs/apresentacao.gif" width="100%" alt="Apresentação: abrir o CursorMotion, ajustar a intensidade e a duração do rastro, esconder o cursor em movimentos rápidos e fechar a janela para a bandeja">
+
+<sub><a href="docs/apresentacao.mp4">Ver em Full HD, 60 quadros por segundo</a></sub>
+
+</div>
+
+## Veja a diferença
+
+O mesmo movimento, ao mesmo tempo, sem e com o CursorMotion.
+
+<div align="center">
+
+<img src="docs/comparacao.gif" width="100%" alt="Comparação lado a lado do mesmo movimento do cursor, sem e com o rastro do CursorMotion">
+
+<sub>Simulação com intensidade de 90% e rastro de 100 ms · <a href="docs/comparacao.mp4">Ver em Full HD, 60 quadros por segundo</a></sub>
+
+</div>
+
+## Por que usar
 
 - **Usa o seu cursor:** o rastro acompanha o ponteiro que você já tem, inclusive os personalizados.
 - **Do seu jeito:** ajuste a intensidade, a duração e a velocidade em que o efeito aparece.
 - **Discreto:** fica na bandeja e pode pausar sozinho em tela cheia.
-- **Simples:** um arquivo só, sem instalação. Gratuito e de código aberto.
+- **Simples:** um arquivo só, sem instalação.
 
-## Baixar
+## Como usar
 
-Pegue o `CursorMotion.zip` na página de **Releases**, extraia para uma pasta fixa e abra o `CursorMotion.exe`.
+1. **[Baixe o CursorMotion.zip](https://github.com/jaguarcrazy/CursorMotion/releases/latest/download/CursorMotion.zip)** e extraia para uma pasta fixa.
+2. Abra o **CursorMotion.exe**.
+3. Ajuste o rastro e feche a janela. O efeito continua ligado, com o ícone perto do relógio.
 
-Requer Windows 10 (versão 1703 ou mais nova) ou Windows 11, 64 bits.
+Para sair, clique com o botão direito no ícone e escolha **Sair**.
 
-O programa não tem assinatura digital, então o Windows pode mostrar o aviso "O Windows protegeu o computador". Se preferir, compile você mesmo a partir do código (veja abaixo).
+> [!NOTE]
+> O programa não tem assinatura digital, então o Windows pode mostrar o aviso "O Windows protegeu o computador". Se preferir, [compile você mesmo](#compilar) a partir do código.
 
 ## Ajustes
 
+<img src="docs/janela.png" width="300" align="right" alt="Janela de ajustes do CursorMotion">
+
 | Ajuste | O que faz |
 | --- | --- |
-| Intensidade | Opacidade do rastro |
-| Duração do rastro | Quanto tempo o rastro leva para sumir (10 a 150 ms) |
-| Velocidade mínima | Só mostra o rastro acima dessa velocidade |
-| Esconder o cursor em movimentos rápidos | Mostra só o rastro enquanto o mouse corre |
-| Pausar em tela cheia | Desliga o efeito em jogos e apresentações |
-| Iniciar com o Windows | Abre direto na bandeja |
+| **Intensidade** | Opacidade do rastro |
+| **Duração do rastro** | Tempo até o rastro sumir, de 10 a 150 ms |
+| **Velocidade mínima** | Só mostra o rastro acima dela |
+| **Esconder o cursor** | Em movimentos rápidos, mostra só o rastro |
+| **Pausar em tela cheia** | Desliga o efeito em jogos e apresentações |
+| **Iniciar com o Windows** | Abre direto na bandeja |
 
-Fechar a janela mantém o efeito ligado. Para sair, clique com o botão direito no ícone da bandeja e escolha **Sair**. Os ajustes ficam em `CursorMotion.ini`, ao lado do programa.
+Os ajustes ficam em `CursorMotion.ini`, ao lado do programa.
 
-## Limitações
+<br clear="right">
 
-- O rastro não aparece por cima do menu Iniciar.
-- Aparecem dois processos no Gerenciador de Tarefas. O segundo fica parado e só devolve o cursor se o programa for encerrado enquanto ele está escondido.
+## Perguntas frequentes
+
+<details>
+<summary><b>Quais versões do Windows funcionam?</b></summary>
+
+Windows 10 (versão 1703 ou mais nova) e Windows 11, de 64 bits.
+</details>
+
+<details>
+<summary><b>Por que aparecem dois processos no Gerenciador de Tarefas?</b></summary>
+
+O segundo fica parado e só devolve o cursor se o programa for encerrado enquanto ele está escondido.
+</details>
+
+<details>
+<summary><b>O rastro aparece em todo lugar?</b></summary>
+
+Quase. Ele não aparece por cima do menu Iniciar.
+</details>
+
+<details>
+<summary><b>Como removo o programa?</b></summary>
+
+Desligue "Iniciar com o Windows", saia pelo ícone da bandeja e apague a pasta.
+</details>
 
 ## Compilar
 
@@ -43,15 +97,10 @@ Com o [Windhawk](https://windhawk.net) instalado, que já traz o compilador:
 powershell -ExecutionPolicy Bypass -File .\compilar.ps1
 ```
 
-Para usar outro `clang++` com MinGW-w64, passe o caminho em `-Compiler`.
+Para usar outro `clang++` com MinGW-w64, passe o caminho em `-Compiler`. O efeito está em `src/engine.cpp`; a janela, a bandeja e os ajustes, em `src/main.cpp`.
 
-- `src/engine.cpp`: o efeito
-- `src/main.cpp`: a janela, a bandeja e os ajustes
+## Créditos e licença
 
-## Créditos
+O motor do efeito foi portado do mod [Pointer Afterimage Motion Blur](https://github.com/sidlikesgrapess/CursorMotionBlur), de **sidlikesgrapess**. A versão independente, a interface e os vídeos foram feitos com ajuda do Claude.
 
-O motor do efeito foi portado do mod [Pointer Afterimage Motion Blur](https://github.com/sidlikesgrapess/CursorMotionBlur), de **sidlikesgrapess**, publicado sob a Unlicense. A versão independente e a interface foram feitas com ajuda do Claude.
-
-## Licença
-
-[Unlicense](LICENSE) (domínio público), a mesma do projeto original.
+Distribuído sob a [Unlicense](LICENSE) (domínio público), a mesma do projeto original.
