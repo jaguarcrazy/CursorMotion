@@ -48,7 +48,9 @@ Para sair, clique com o botão direito no ícone e escolha **Sair**.
 
 ## Ajustes
 
-<img src="docs/janela.png" width="300" align="right" alt="Janela de ajustes do CursorMotion">
+<div align="center">
+
+<img src="docs/janela.png" width="360" alt="Janela de ajustes do CursorMotion">
 
 | Ajuste | O que faz |
 | --- | --- |
@@ -59,9 +61,9 @@ Para sair, clique com o botão direito no ícone e escolha **Sair**.
 | **Pausar em tela cheia** | Desliga o efeito em jogos e apresentações |
 | **Iniciar com o Windows** | Abre direto na bandeja |
 
-Os ajustes ficam em `CursorMotion.ini`, ao lado do programa.
+</div>
 
-<br clear="right">
+Os ajustes ficam em `CursorMotion.ini`, ao lado do programa.
 
 ## Perguntas frequentes
 
